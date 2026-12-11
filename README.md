@@ -97,5 +97,3 @@ This assignment strengthened my understanding of how independently executing pro
 ## Attribution
 
 Developed as an **undergraduate System Programming course assignment at National Taiwan University**. The assignment specification, testing infrastructure, and any provided starter materials belong to the course staff. This repository is presented as coursework, not as an independently designed production key–value database or a security-reviewed implementation.
-
-> **Academic integrity:** The full solution should remain private unless the course staff explicitly permits public sharing.
